@@ -4,24 +4,22 @@ public:
        int n = piles.size();
        int low = 1; 
        int high = 0; 
-       for(int i=0; i<n; i++ ){
-        high = max(piles[i], high);
+       for(int i=0; i<n; i++){
+        high = max(high, piles[i]);
        }
-
-       int ans = 0; 
-
+       int ans;
        while(low<=high){
-        int mid = (low + high) /2; 
-        long long hrs = 0; 
-        for(int i=0; i<n;  i++){
-            hrs += (piles[i] + mid -1LL) / mid;
+        int mid = (low+high)/2;
+        long long hours =0;
+        for(int i=0; i<n; i++){
+            hours += (piles[i] + mid -1)/mid;
         }
-        if(hrs > h) low = mid+1; 
-        else {
-             ans =  mid; 
-             high = mid-1; 
+        if(hours <= h) {ans = mid;
+        high = mid-1;
         }
+        else  low = mid+1; 
+        
        }
-        return ans; 
+       return ans; 
     } 
 };
