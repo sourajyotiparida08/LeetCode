@@ -1,23 +1,22 @@
 class Solution {
 public:
-void findCombination(int ind, int target, vector<int>& arr, vector<int>&ds, vector<vector<int>>& ans){
+void printCombination(int ind, vector<int>& arr,int target, int sum, vector<int>& ds, vector<vector<int>>& ans){
+    if(sum > target) return;
     if(ind == arr.size()){
-        if(target == 0){
+        if(sum == target){
             ans.push_back(ds);
         }
         return;
     }
-    if(arr[ind]<= target){
-        ds.push_back(arr[ind]);
-        findCombination(ind, target-arr[ind],arr, ds, ans);
-        ds.pop_back();
-    }
-    findCombination(ind+1, target, arr,ds, ans);
+    ds.push_back(arr[ind]);
+    printCombination(ind, arr, target, sum+arr[ind], ds, ans);
+    ds.pop_back();
+    printCombination(ind+1, arr, target, sum, ds, ans);
 }
     vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
-        vector<vector<int>> ans; 
-        vector<int> ds; 
-        findCombination(0,target,candidates,ds,ans);
-        return ans; 
+       vector<vector<int>> ans;
+       vector<int> ds; 
+       printCombination(0, candidates,target, 0, ds, ans);
+       return ans;
     }
 };
