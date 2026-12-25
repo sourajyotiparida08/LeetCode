@@ -1,18 +1,19 @@
 class Solution {
 public:
+void printSubset(int ind, vector<int>& nums, vector<int>& ds, vector<vector<int>>& ans){
+    if(ind == nums.size()){
+        ans.push_back(ds);
+        return;
+    }
+    ds.push_back(nums[ind]);
+    printSubset(ind+1, nums, ds, ans);
+    ds.pop_back();
+    printSubset(ind+1, nums, ds, ans);
+}
     vector<vector<int>> subsets(vector<int>& nums) {
-        int n = nums.size();
-        int total = 1 << n;
+        vector<int> ds; 
         vector<vector<int>> ans;
-        for(int num = 0; num <total ; num++){
-            vector<int> substr;
-            for(int i=0; i<n; i++){
-                if(num & (1<<i)){
-                    substr.push_back(nums[i]);
-                }
-            }
-            ans.push_back(substr);
-        }
+        printSubset(0, nums, ds, ans);
         return ans;
     }
 };
