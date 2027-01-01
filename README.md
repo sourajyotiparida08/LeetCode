@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/sourajyotiparida08/LeetCode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/sourajyotiparida08/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/sourajyotiparida08/LeetCode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/sourajyotiparida08/LeetCode/tree/master/0189-rotate-array) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/sourajyotiparida08/LeetCode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/sourajyotiparida08/LeetCode/tree/master/0050-powx-n) |
 | [1922-count-good-numbers](https://github.com/sourajyotiparida08/LeetCode/tree/master/1922-count-good-numbers) |
 ## Backtracking
@@ -238,5 +240,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/sourajyotiparida08/LeetCode/tree/master/0002-add-two-numbers) |
 | [0237-delete-node-in-a-linked-list](https://github.com/sourajyotiparida08/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
